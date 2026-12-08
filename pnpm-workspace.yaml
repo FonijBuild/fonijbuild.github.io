@@ -1,0 +1,2 @@
+overrides:
+  "@astrojs/astro2tsx": "0.1.4"
